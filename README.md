@@ -86,3 +86,4 @@ The gasket is placed between the socket and spigot to prevent leakage.
 ### 9. RESULT
 
 Thus, the 3D model of a socket and spigot joint was successfully designed and assembled using Autodesk Fusion 360. The socket, spigot, pipe sections and rubber gasket were modelled to form the complete joint.
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/d2414293-a939-482a-9436-f0f0ca5e6c13" />
